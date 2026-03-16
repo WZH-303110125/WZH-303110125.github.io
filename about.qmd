@@ -1,0 +1,10 @@
+---
+title: "关于我"
+---
+
+# 个人介绍
+## 学习目标
+跟随课程掌握 Quarto 网站搭建与 GitHub Pages 发布方法。
+
+## 联系方式
+- GitHub：https://github.com/WZH-303110125
