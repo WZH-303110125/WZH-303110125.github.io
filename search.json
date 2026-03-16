@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "欢迎来到我的主页",
+    "section": "",
+    "text": "学号：2025303110125\n姓名：王子恒\n课程：数据驱动的可重复性研究\n\n\n\n\n这是第3次课的 Quarto 网站作业，包含首页和关于页。"
+  },
+  {
+    "objectID": "index.html#基本信息",
+    "href": "index.html#基本信息",
+    "title": "欢迎来到我的主页",
+    "section": "",
+    "text": "学号：2025303110125\n姓名：王子恒\n课程：数据驱动的可重复性研究"
+  },
+  {
+    "objectID": "index.html#作业说明",
+    "href": "index.html#作业说明",
+    "title": "欢迎来到我的主页",
+    "section": "",
+    "text": "这是第3次课的 Quarto 网站作业，包含首页和关于页。"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "关于我",
+    "section": "",
+    "text": "跟随课程掌握 Quarto 网站搭建与 GitHub Pages 发布方法。\n\n\n\n\nGitHub：https://github.com/WZH-303110125"
+  },
+  {
+    "objectID": "about.html#学习目标",
+    "href": "about.html#学习目标",
+    "title": "关于我",
+    "section": "",
+    "text": "跟随课程掌握 Quarto 网站搭建与 GitHub Pages 发布方法。"
+  },
+  {
+    "objectID": "about.html#联系方式",
+    "href": "about.html#联系方式",
+    "title": "关于我",
+    "section": "",
+    "text": "GitHub：https://github.com/WZH-303110125"
+  }
+]
